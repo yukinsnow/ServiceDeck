@@ -1,0 +1,11 @@
+# Local build and test artifacts
+.build/
+*.pdb
+*.user
+*.suo
+__pycache__/
+*.pyc
+
+# Release archives are uploaded to GitHub Releases, not committed
+ServiceDeck-*-win.zip
+ServiceDeck-*-SHA256SUMS.txt
